@@ -1,0 +1,12 @@
+GLOBAL MARKET APK - MOBILE SE BUILD KARNE KA TARIKA
+
+1) GitHub account banayein/sign in karein: https://github.com
+2) Browser me github.com par New repository banayein. Naam: global-market-demo
+3) Is ZIP ko extract karna zaroori hai. GitHub repository me GlobalMarket folder ke ANDAR ki files/folders upload karein (including hidden .github folder).
+4) Upload/commit ke baad repository ke Actions tab me jayein.
+5) "Build GLOBAL MARKET APK" workflow kholein, Run workflow dabayein.
+6) Build complete hone par workflow run ke neeche Artifacts me GLOBAL-MARKET-debug-apk download karein.
+7) ZIP artifact extract karke app-debug.apk par tap karein. Android ke prompt par sirf tab install allow karein jab aap apne banaye project par bharosa karte hon.
+
+NOTE: GitHub account aur internet chahiye. APK debug build hai, Play Store release/signed production app nahi.
+Yeh demo-only app hai: real trading, bank transfer, deposit/withdrawal ya live market integration nahi hai.
